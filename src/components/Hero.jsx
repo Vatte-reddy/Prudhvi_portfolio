@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
+import Hero_profile from "./images/Prudhvi_reddy.jpeg";
 
 export default function Hero() {
   const roles = ["Full-Stack Developer", "DSA Enthusiast", "Problem Solver"];
@@ -109,7 +110,7 @@ export default function Hero() {
                 {/* Photo container */}
                 <div className="relative w-56 h-56 sm:w-72 sm:h-72 md:w-80 md:h-80 lg:w-96 lg:h-96 rounded-full overflow-hidden border-4 border-gray-900 bg-gray-800">
                   <img 
-                    src="https://media.licdn.com/dms/image/v2/D5603AQFqvrM_Lw9Rig/profile-displayphoto-scale_400_400/B56ZuCac26GsAg-/0/1767419531971?e=1783555200&v=beta&t=VnXBhJElfVbvtShGHG5B_FpsZzd_SPnYK_30FjJ9pKI"
+                    src={Hero_profile}
                     alt="Prudhvidhar Reddy Vatte"
                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                   />

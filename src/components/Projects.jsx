@@ -61,7 +61,8 @@ MatchHub is a sports team matchmaking platform designed to connect teams looking
 //     id: 5,
 //     title: "AgriConnect",
 //     image: "/projects/FoodLink_mainPage.png",
-//     tech: ["React", "Vite", "Web APIs", "LocalStorage"],
+//     tech: ["React", "Vite"
+// +, "Web APIs", "LocalStorage"],
 //     short:
 //       "A digital platform that bridges the gap between farmers, buyers, and agricultural service providers.",
 //     full: `
